@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=DeckRepeat
+Comment=Offline spaced-repetition flashcards with FSRS, SM-2 & Anki .apkg support
+Exec=qmlscene qml/Main.qml
+Icon=assets/icon.png
+Terminal=false
+Type=Application
+Categories=Education;Office;
+X-Lomiri-Touch=true
+X-Lomiri-Default-Department-ID=accessories

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed square opaque background -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#bg)"/>
+  <rect x="0" y="0" width="512" height="10" fill="#38BDF8" opacity="0.28"/>
+  <rect x="0" y="502" width="512" height="10" fill="#020617" opacity="0.7"/>
+
+  <!-- Stacked back cards -->
+  <rect x="128" y="68" width="286" height="340" rx="22" fill="#0B1220" opacity="0.55"/>
+  <rect x="114" y="82" width="288" height="340" rx="22" fill="#1D4ED8" opacity="0.88"/>
+  <rect x="98" y="98" width="288" height="340" rx="22" fill="#0284C7" opacity="0.92"/>
+
+  <!-- Front flashcard -->
+  <rect x="82" y="114" width="292" height="332" rx="22" fill="url(#cardGrad)"/>
+
+  <!-- Top accent header strip on card -->
+  <rect x="82" y="114" width="292" height="22" rx="10" fill="url(#accentGrad)"/>
+  <rect x="82" y="126" width="292" height="10" fill="url(#accentGrad)"/>
+
+  <!-- Cloze / Question bars -->
+  <rect x="116" y="172" width="144" height="22" rx="8" fill="#0F172A"/>
+  <rect x="116" y="210" width="224" height="36" rx="10" fill="#DBEAFE"/>
+  <rect x="128" y="222" width="166" height="12" rx="6" fill="#2563EB"/>
+
+  <!-- Divider -->
+  <rect x="116" y="270" width="224" height="4" rx="2" fill="#CBD5E1"/>
+
+  <!-- Answer bars -->
+  <rect x="116" y="296" width="206" height="16" rx="7" fill="#334155" opacity="0.85"/>
+  <rect x="116" y="328" width="172" height="16" rx="7" fill="#475569" opacity="0.70"/>
+  <rect x="116" y="360" width="132" height="16" rx="7" fill="#64748B" opacity="0.55"/>
+
+  <!-- Rating dots at bottom of card -->
+  <circle cx="132" cy="410" r="10" fill="#EF4444"/>
+  <circle cx="164" cy="410" r="10" fill="#F59E0B"/>
+  <circle cx="196" cy="410" r="10" fill="#10B981"/>
+  <circle cx="228" cy="410" r="10" fill="#38BDF8"/>
+
+  <!-- Repeat / Mastery badge -->
+  <circle cx="380" cy="396" r="56" fill="#0F172A" opacity="0.35"/>
+  <circle cx="376" cy="392" r="52" fill="url(#emeraldGrad)"/>
+  <path d="M356 392 l14 14 l28 -30" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

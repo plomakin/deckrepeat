@@ -1,0 +1,16 @@
+{
+  "name": "deckrepeat.plm",
+  "version": "1.0.0",
+  "architecture": "all",
+  "title": "DeckRepeat",
+  "description": "Offline spaced-repetition flashcard app for Ubuntu Touch 24.04 with FSRS-5 & SM-2 scheduling, Cloze deletions, media/audio playback, 365-day review heatmap, and Anki .apkg (schema 11 & 18) import/export.",
+  "framework": "ubuntu-touch-24.04-1.x",
+  "hooks": {
+    "deckrepeat": {
+      "apparmor": "deckrepeat.apparmor",
+      "desktop": "deckrepeat.desktop",
+      "content-hub": "content-hub.json"
+    }
+  },
+  "maintainer": "plomakin <plomakin@users.noreply.github.com>"
+}
